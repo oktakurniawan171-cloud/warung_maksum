@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontak | Warung Maksum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="topbar">
+  <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  <h1>Kontak</h1>
+  <a href="keranjang.html" class="cart-icon">
+    🛒 <span id="cartBadge"></span>
+  </a>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <a href="index.html">Beranda</a>
+  <a href="menu.html">Menu</a>
+  <a href="keranjang.html">Keranjang</a>
+  <a href="profil.html">Profil</a>
+  <a href="kontak.html">Kontak</a>
+  <a href="admin-login.html">Admin</a>
+</div>
+
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<!-- ISI -->
+<div class="container">
+  <h2>Hubungi Warung Maksum</h2>
+
+  <p><b>📍 Alamat</b><br>
+  Jl. Contoh No.123, Indonesia</p>
+
+  <p><b>📞 WhatsApp</b><br>
+  0895-4136-02029</p>
+
+  <p><b>⏰ Jam Buka</b><br>
+  Setiap hari 08.00 – 22.00</p>
+
+  <hr>
+
+  <button onclick="window.open('https://wa.me/62895413602029','_blank')">
+    💬 Chat WhatsApp
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

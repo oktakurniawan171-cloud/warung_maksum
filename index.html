@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Maksum</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  <h1>Warung Maksum</h1>
+  <a href="keranjang.html" class="cart-icon">🛒 <span id="cartBadge"></span></a>
+</header>
+
+<div class="sidebar">
+  <a href="index.html">Beranda</a>
+  <a href="menu.html">Menu</a>
+  <a href="keranjang.html">Keranjang</a>
+  <a href="profil.html">Profil</a>
+  <a href="kontak.html">Kontak</a>
+  <a href="admin-login.html">Admin</a>
+</div>
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="container">
+  <h2>Selamat Datang 👋</h2>
+  <p>Masakan rumahan lezat & terjangkau.</p>
+  <a href="menu.html"><button>Lihat Menu</button></a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

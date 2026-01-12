@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  <h1>Menu</h1>
+  <a href="keranjang.html" class="cart-icon">🛒 <span id="cartBadge"></span></a>
+</header>
+
+<div class="sidebar">
+  <a href="index.html">Beranda</a>
+  <a href="menu.html">Menu</a>
+  <a href="keranjang.html">Keranjang</a>
+  <a href="profil.html">Profil</a>
+  <a href="kontak.html">Kontak</a>
+  <a href="admin-login.html">Admin</a>
+</div>
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="container menu">
+  <div class="card">
+    <h3>Nasi Goreng</h3>
+    <p>Rp 15000</p>
+    <button onclick="addToCart('Nasi Goreng',15000)">Tambah</button>
+  </div>
+
+  <div class="card">
+    <h3>Mie Goreng</h3>
+    <p>Rp 13000</p>
+    <button onclick="addToCart('Mie Goreng',13000)">Tambah</button>
+  </div>
+
+  <div class="card">
+    <h3>Ayam Goreng</h3>
+    <p>Rp 18000</p>
+    <button onclick="addToCart('Ayam Goreng',18000)">Tambah</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

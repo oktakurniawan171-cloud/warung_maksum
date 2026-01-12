@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profil</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <span class="menu-btn" onclick="toggleMenu()">☰</span>
+  <h1>Profil</h1>
+</header>
+
+<div class="sidebar">
+  <a href="index.html">Beranda</a>
+  <a href="menu.html">Menu</a>
+  <a href="keranjang.html">Keranjang</a>
+  <a href="profil.html">Profil</a>
+  <a href="kontak.html">Kontak</a>
+  <a href="admin-login.html">Admin</a>
+</div>
+
+<div class="overlay" onclick="toggleMenu()"></div>
+
+<div class="container">
+  <div id="loginBox">
+    <input id="username" placeholder="Username">
+    <input id="password" type="password" placeholder="Password">
+    <button onclick="loginUser()">Login</button>
+  </div>
+
+  <div id="profileBox" style="display:none">
+    <h3>Halo, <span id="userName"></span></h3>
+    <button onclick="logoutUser()">Logout</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
